@@ -1,0 +1,17 @@
+# IDE files
+.idea/
+.gradle/
+*.iml
+local.properties
+
+# Build output
+/build
+/app/build
+
+# Captures and logs
+captures/
+*.log
+
+# Keystore files
+*.jks
+*.keystore
